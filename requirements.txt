@@ -1,0 +1,6 @@
+google-adk==1.36.1
+google-genai
+mcp
+python-dotenv
+aiosqlite
+sqlalchemy
